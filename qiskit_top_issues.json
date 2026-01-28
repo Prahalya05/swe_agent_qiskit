@@ -1,0 +1,27 @@
+[
+  {
+    "number": 11377,
+    "title": "multi-control gate attributes not preserved by QPY",
+    "score": 0.7285271690735335
+  },
+  {
+    "number": 13878,
+    "title": "Circuit draw does not close rendered image which appears in the next plot",
+    "score": 0.6843752673054322
+  },
+  {
+    "number": 6616,
+    "title": "plot_circuit_layout output unexpected with registerless circuits",
+    "score": 0.6577920064910463
+  },
+  {
+    "number": 6731,
+    "title": "Error in reverse_bits()  method when used with circuits with isolated qubits",
+    "score": 0.6560606907768077
+  },
+  {
+    "number": 15595,
+    "title": "inverse() on circuits containing initialize() crashes with a misleading internal error instead of raising CircuitError, like in the case of reset()",
+    "score": 0.6458832797745578
+  }
+]
